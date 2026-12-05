@@ -1,0 +1,54 @@
+{
+  "updatedAt": "2026-12-05T09:05:01+08:00",
+  "projects": [
+    {
+      "name": "WRF",
+      "platform": "灵晟 · 单节点 576 核",
+      "status": "待登记",
+      "result": null,
+      "check": "八个变量的 Pearson 相关系数均须大于 0.9999。记录第 2 至 240 步的累计耗时。",
+      "materials": ["bin/wrf/wrf.exe", "src/wrf/", "build.sh", "manifest.json", "report.pdf"]
+    },
+    {
+      "name": "SuperMSA",
+      "platform": "sccteam · 单节点 56 核",
+      "status": "待登记",
+      "result": null,
+      "check": "使用 /WORK/sccom/final100 的决赛数据库和查询集。原始日志需包含端到端耗时和正确性指标。",
+      "materials": ["run.log", "report.pdf", "code/"]
+    },
+    {
+      "name": "SuperShip",
+      "platform": "Jetson AGX Orin 64GB · 抽签时段",
+      "status": "待登记",
+      "result": null,
+      "check": "在分配的三小时内完成 3000 张 BMP，记录从读取到结果文件关闭的用时。AP50 门槛为 0.59045。",
+      "materials": ["run.log", "submission.json", "report.pdf", "code/"]
+    },
+    {
+      "name": "SuperJUNO",
+      "platform": "RTX 4090 · 每作业一张 GPU",
+      "status": "待登记",
+      "result": null,
+      "check": "测例 0–9 各提交一个作业。每例记录 TOTAL、计时 CSV、PE 和 tvE 校验、退出码及产物 SHA-256。",
+      "materials": ["report.pdf", "run.slurm", "path.txt", "code/", "output/logs/", "output/sparsify/", "output/PE/", "output/tvE/"],
+      "cases": [
+        {"id": 0, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
+        {"id": 1, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
+        {"id": 2, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
+        {"id": 3, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
+        {"id": 4, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
+        {"id": 5, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
+        {"id": 6, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
+        {"id": 7, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
+        {"id": 8, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
+        {"id": 9, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null}
+      ]
+    }
+  ],
+  "deliverables": [
+    {"name": "REPORT 总包", "status": "待登记", "description": "四题材料统一提交为一个不超过 100 MiB 的 .tar.gz。"},
+    {"name": "海报", "status": "待登记", "description": "暂定 12 月 6 日 08:00 前提交，展示含采访共 5 分钟。"},
+    {"name": "答辩 PPT", "status": "待登记", "description": "暂定 12 月 6 日 12:00 前提交，汇报约 5–7 分钟。"}
+  ]
+}
