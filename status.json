@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:05:01+08:00",
+  "updatedAt": "2026-12-05T09:09:38+08:00",
   "projects": [
     {
       "name": "WRF",
@@ -12,7 +12,7 @@
     {
       "name": "SuperMSA",
       "platform": "sccteam · 单节点 56 核",
-      "status": "待登记",
+      "status": "初赛代码已导入",
       "result": null,
       "check": "使用 /WORK/sccom/final100 的决赛数据库和查询集。原始日志需包含端到端耗时和正确性指标。",
       "materials": ["run.log", "report.pdf", "code/"]
@@ -20,7 +20,7 @@
     {
       "name": "SuperShip",
       "platform": "Jetson AGX Orin 64GB · 抽签时段",
-      "status": "待登记",
+      "status": "初赛代码已导入",
       "result": null,
       "check": "在分配的三小时内完成 3000 张 BMP，记录从读取到结果文件关闭的用时。AP50 门槛为 0.59045。",
       "materials": ["run.log", "submission.json", "report.pdf", "code/"]
@@ -28,7 +28,7 @@
     {
       "name": "SuperJUNO",
       "platform": "RTX 4090 · 每作业一张 GPU",
-      "status": "待登记",
+      "status": "初赛代码已导入",
       "result": null,
       "check": "测例 0–9 各提交一个作业。每例记录 TOTAL、计时 CSV、PE 和 tvE 校验、退出码及产物 SHA-256。",
       "materials": ["report.pdf", "run.slurm", "path.txt", "code/", "output/logs/", "output/sparsify/", "output/PE/", "output/tvE/"],
