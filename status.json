@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:09:38+08:00",
+  "updatedAt": "2026-12-05T17:43:26+08:00",
   "projects": [
     {
       "name": "WRF",
@@ -28,21 +28,21 @@
     {
       "name": "SuperJUNO",
       "platform": "RTX 4090 · 每作业一张 GPU",
-      "status": "初赛代码已导入",
-      "result": null,
+      "status": "十例完整校验通过",
+      "result": "合计 1110.493752 秒 · 平均 111.049 秒",
       "check": "测例 0–9 各提交一个作业。每例记录 TOTAL、计时 CSV、PE 和 tvE 校验、退出码及产物 SHA-256。",
       "materials": ["report.pdf", "run.slurm", "path.txt", "code/", "output/logs/", "output/sparsify/", "output/PE/", "output/tvE/"],
       "cases": [
-        {"id": 0, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
-        {"id": 1, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
-        {"id": 2, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
-        {"id": 3, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
-        {"id": 4, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
-        {"id": 5, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
-        {"id": 6, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
-        {"id": 7, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
-        {"id": 8, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null},
-        {"id": 9, "job": null, "seconds": null, "pe": null, "tve": null, "exitCode": null}
+        {"id": 0, "job": 1417331, "seconds": 107.011275, "pe": "PASS", "tve": "PASS", "exitCode": 0},
+        {"id": 1, "job": 1417336, "seconds": 107.526894, "pe": "PASS", "tve": "PASS", "exitCode": 0},
+        {"id": 2, "job": 1417330, "seconds": 110.497779, "pe": "PASS", "tve": "PASS", "exitCode": 0},
+        {"id": 3, "job": 1417303, "seconds": 105.941684, "pe": "PASS", "tve": "PASS", "exitCode": 0},
+        {"id": 4, "job": 1417327, "seconds": 107.39004, "pe": "PASS", "tve": "PASS", "exitCode": 0},
+        {"id": 5, "job": 1417400, "seconds": 117.260401, "pe": "PASS", "tve": "PASS", "exitCode": 0},
+        {"id": 6, "job": 1417329, "seconds": 115.805337, "pe": "PASS", "tve": "PASS", "exitCode": 0},
+        {"id": 7, "job": 1417334, "seconds": 113.273552, "pe": "PASS", "tve": "PASS", "exitCode": 0},
+        {"id": 8, "job": 1417328, "seconds": 111.951293, "pe": "PASS", "tve": "PASS", "exitCode": 0},
+        {"id": 9, "job": 1417337, "seconds": 113.835497, "pe": "PASS", "tve": "PASS", "exitCode": 0}
       ]
     }
   ],
